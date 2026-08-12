@@ -1,3 +1,3 @@
 ## 📊 Retail Sales Dashboard
 
-![Retail Sales Dashboard](Screenshots/retail_dashboard.png)
+![Retail Sales Dashboard](retail_dashboard.png)
