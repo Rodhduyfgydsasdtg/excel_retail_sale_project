@@ -1,1 +1,3 @@
-# excel_retail_sale_project
+## 📊 Retail Sales Dashboard
+
+![Retail Sales Dashboard](Screenshots/retail_dashboard.png)
